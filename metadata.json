@@ -1,0 +1,6 @@
+{
+  "name": "Fluid Properties & Fluid Statics — 3D Virtual Lab",
+  "description": "Interactive 3D Mechanical Engineering laboratory covering viscosity, capillarity, bulk modulus, compressible De Laval nozzle flow, manometers, hydrostatic forces on plane and curved gates, and ship metacentric stability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
